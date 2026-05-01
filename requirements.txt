@@ -1,0 +1,6 @@
+aiohttp
+loguru
+openai
+pydantic
+pydantic-settings
+scenedetect[opencv]
